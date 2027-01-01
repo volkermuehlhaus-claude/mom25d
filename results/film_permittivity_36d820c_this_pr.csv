@@ -1,0 +1,41 @@
+film_um,film_eps_r,margin_um,edge_um,cell_um,largest_um,C_fF,reference_fF,error_percent,unknowns,estimated_error_S,warnings
+0.1,4.1,0.6,2,6,20,228.531,227.323,0.53,528,1.0e-06,
+0.1,4.1,0.6,1,3,20,228.614,227.323,0.57,1162,1.0e-06,
+0.1,4.1,0.6,0.5,1.5,20,228.913,227.323,0.7,3377,2.9e-06,
+0.1,4.1,0.6,0.3,1.5,2,228.91,227.323,0.7,3646,3.1e-06,
+0.1,4.1,5,2,6,20,228.472,228.72,-0.11,597,1.0e-06,
+0.1,4.1,5,1,3,20,229.138,228.72,0.18,1238,1.0e-06,
+0.1,4.1,5,0.5,1.5,20,230.234,228.72,0.66,3718,2.5e-06,
+0.1,4.1,5,0.3,1.5,2,230.496,228.72,0.78,4844,3.3e-06,"metal 'low' has cells up to 7 um long, more than `largest`: the mesher puts few points into metal that is hundreds of micrometres wide. If it carries the return current of other metals, mesh it with g"
+0.1,7.0,0.6,2,6,20,387.015,383.238,0.99,528,6.6e-06,
+0.1,7.0,0.6,1,3,20,386.274,383.238,0.79,1162,1.0e-06,
+0.1,7.0,0.6,0.5,1.5,20,386.527,383.238,0.86,3377,2.5e-06,
+0.1,7.0,0.6,0.3,1.5,2,386.489,383.238,0.85,3646,2.6e-06,
+0.1,7.0,5,2,6,20,385.607,384.58,0.27,597,3.5e-06,
+0.1,7.0,5,1,3,20,386.141,384.58,0.41,1238,1.0e-06,
+0.1,7.0,5,0.5,1.5,20,387.724,384.58,0.82,3718,4.8e-06,
+0.1,7.0,5,0.3,1.5,2,388.817,384.58,1.1,4844,2.9e-06,"metal 'low' has cells up to 7 um long, more than `largest`: the mesher puts few points into metal that is hundreds of micrometres wide. If it carries the return current of other metals, mesh it with g"
+0.1,16.87,0.6,2,6,20,908.288,912.533,-0.47,528,4.9e-05,
+0.1,16.87,0.6,1,3,20,917.094,912.533,0.5,1162,1.0e-06,
+0.1,16.87,0.6,0.5,1.5,20,920.783,912.533,0.9,3377,4.0e-06,
+0.1,16.87,0.6,0.3,1.5,2,921.442,912.533,0.98,3646,1.9e-06,
+0.1,16.87,5,2,6,20,919.844,913.766,0.67,597,4.9e-05,
+0.1,16.87,5,1,3,20,917.66,913.766,0.43,1238,4.5e-06,
+0.1,16.87,5,0.5,1.5,20,915.763,913.766,0.22,3718,1.3e-05,
+0.1,16.87,5,0.3,1.5,2,928.987,913.766,1.67,4844,4.1e-06,"metal 'low' has cells up to 7 um long, more than `largest`: the mesher puts few points into metal that is hundreds of micrometres wide. If it carries the return current of other metals, mesh it with g"
+0.04,7.0,0.6,2,6,20,945.323,943.108,0.23,528,6.2e-05,
+0.04,7.0,0.6,1,3,20,941.805,943.108,-0.14,1162,2.5e-06,
+0.04,7.0,0.6,0.5,1.5,20,946.858,943.108,0.4,3377,1.5e-06,
+0.04,7.0,0.6,0.3,1.5,2,945.852,943.108,0.29,3646,1.0e-06,
+0.04,7.0,5,2,6,20,942.342,944.436,-0.22,597,9.4e-06,
+0.04,7.0,5,1,3,20,939.437,944.436,-0.53,1238,1.5e-06,
+0.04,7.0,5,0.5,1.5,20,944.571,944.436,0.01,3718,3.4e-06,
+0.04,7.0,5,0.3,1.5,2,955.316,944.436,1.15,4844,1.0e-06,"metal 'low' has cells up to 7 um long, more than `largest`: the mesher puts few points into metal that is hundreds of micrometres wide. If it carries the return current of other metals, mesh it with g"
+0.04,16.87,0.6,2,6,20,2090.382,2258.901,-7.46,528,7.9e-04,estimated error of the solver 7.9e-04 at the tightest tolerance
+0.04,16.87,0.6,1,3,20,2177.189,2258.901,-3.62,1162,2.3e-04,estimated error of the solver 2.3e-04 at the tightest tolerance
+0.04,16.87,0.6,0.5,1.5,20,2302.395,2258.901,1.93,3377,5.7e-05,
+0.04,16.87,0.6,0.3,1.5,2,2254.044,2258.901,-0.21,3646,1.0e-05,
+0.04,16.87,5,2,6,20,2530.756,2260.172,11.97,597,9.9e-03,estimated error of the solver 9.9e-03 at the tightest tolerance
+0.04,16.87,5,1,3,20,2232.586,2260.172,-1.22,1238,2.8e-04,estimated error of the solver 2.8e-04 at the tightest tolerance
+0.04,16.87,5,0.5,1.5,20,2192.923,2260.172,-2.98,3718,1.5e-03,estimated error of the solver 1.5e-03 at the tightest tolerance
+0.04,16.87,5,0.3,1.5,2,2308.394,2260.172,2.13,4844,4.3e-05,"metal 'low' has cells up to 7 um long, more than `largest`: the mesher puts few points into metal that is hundreds of micrometres wide. If it carries the return current of other metals, mesh it with g"
